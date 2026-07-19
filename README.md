@@ -10,8 +10,7 @@ Sanitize [Continue](https://continue.dev) session transcript exports and rewrite
 | **License** | [MIT](LICENSE) (permissive; fork, modify, redistribute) |
 | **Deps** | Python ≥ 3.11, [`mcp`](https://pypi.org/project/mcp/) |
 
-Standalone package. No dependency on electronics/RF MCP suites.
-
+Standalone package.
 ---
 
 ## Privacy contract
