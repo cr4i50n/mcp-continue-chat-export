@@ -1,0 +1,32 @@
+[project]
+name = "continue-chat-export"
+version = "0.1.0"
+description = "Sanitize and format Continue session exports into readable Obsidian chat markdown. Disk-to-disk; MCP tools return metadata only."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+  "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+continue-chat-export = "continue_chat_export.cli:main"
+continue-chat-export-mcp = "continue_chat_export.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/continue_chat_export"]
+
+[tool.hatch.build.targets.wheel.sources]
+"src/continue_chat_export" = "continue_chat_export"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

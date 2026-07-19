@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+.env
+.DS_Store
+.write_probe
+.write_probe2
+
+# Real Continue / Obsidian session exports — never commit
+*_session.md
+*.session.md
+*.chat.md
+*.bak_nulls
+*.bak_continue_export
+*.bak_short
+README.md.bak_short
+
+# Synthetic test fixtures remain trackable
+!tests/fixtures/
+!tests/fixtures/**
